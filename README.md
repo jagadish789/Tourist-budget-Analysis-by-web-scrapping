@@ -1,5 +1,6 @@
 📌 Project Overview
-This project aims to automate the collection and analysis of travel costs from various tourism platforms. By using web scraping techniques, it extracts real-time data on accommodations, transportation, and activities to help travelers plan their tours within specific budget constraints.
+This project aims to automate the collection and analysis of travel costs from various tourism platforms.
+By using web scraping techniques, it extracts real-time data on accommodations, transportation, and activities to help travelers plan their tours within specific budget constraints.
 🚀 Key Features
 Automated Data Extraction: Scrapes pricing information from travel websites.
 Budget Comparison: Analyzes costs across different destinations or platforms (e.g., Airbnb vs. Hotels).
